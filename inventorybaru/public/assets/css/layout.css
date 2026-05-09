@@ -1,0 +1,332 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    /* background: #f4f6f9; */
+    /* background-color: var(--bg-main); */
+    /* background-color: #f1f5f9; */
+    background: linear-gradient(180deg, #f8fafc, #eef2f7);
+    overflow: hidden;
+    /* height: 80%; */
+    /* zoom: 80%; */
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    min-height: 100vh;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(206, 220, 137, 0.516);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.btn-logout:hover {
+    color: #000000;
+    transform: scale(1.1);
+}
+
+.btn-logout {
+    /* background: rgb(211, 42, 42); */
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.content-wrapper {
+    display: flex;
+    flex: 1;
+    min-height: calc(100vh - 60px); /* 60px tinggi topbar */
+    /* max-width: 1200px; */
+}
+
+/* .menu-bottom {
+    padding: 15px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+} */
+
+.sidebar-menu {
+    flex: 1;
+}
+
+.sidebar {
+    top: 0%;
+    bottom: 20px;
+    width: 200px;
+    /* height: 750px; */
+     height: calc(100vh - 10px);
+    /* background: #ffffff; */
+    /* background: transparent; */
+    /* color: #cbd5e1; */
+    background: #d7deeb;
+    position: fixed;
+    padding-top: 10px;
+    flex-direction: column;
+    display: flex;
+
+
+    border-radius: 0 20px 20px 0; 
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin: 4px 8px;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    text-decoration: none;
+    /* color: #cbd5e1; */
+    color: #000000;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    font-size: 12px;
+}
+
+.sidebar ul li a i {
+    width: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.sidebar ul li a:hover {
+    background: #334155;
+    color: #ffffff;
+}
+
+.sidebar ul li a.active {
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+}
+
+.sidebar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    /* padding: 20px 50px; */
+    /* border-bottom: 1px solid rgba(0,0,0,0.06); */
+}
+
+.sidebar-footer {
+    padding: 20px;
+}
+
+/* Card Profil */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px;
+    background: #eef2f8;
+    border-radius: 16px;
+    margin-bottom: 16px;
+}
+
+/* Avatar bulat */
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #c7d2e6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Info teks */
+.profile-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.profile-role {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Logout */
+.logout-link {
+    display: flex;
+    justify-content: center;     /* ini yang bikin isi ke tengah */
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 0;
+    border-radius: 12px;
+    margin-bottom: 10px;
+
+    background: #ef4444;         /* merah modern */
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.logout-link:hover {
+    background: #dc2626;         /* merah lebih gelap saat hover */
+}
+
+.logout-link:active {
+    transform: scale(0.98);      /* efek tekan halus */
+}
+
+.brand-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-icon {
+    font-size: 17px;
+}
+
+.brand-top {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.brand-bottom {
+    margin-top: 2px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    margin-left: 200px;
+    height: 100%;
+    overflow-y: auto;
+    /* max-width: 1100px; */
+    max-width: auto;
+    /* border-radius: 20px; */
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    flex: 1;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.topbar a {
+    color: #e4e4e4;
+    text-decoration: none;
+    font-weight: 500;   
+}
+
+.topbar a:hover {
+    text-decoration: underline;
+}
+
+.topbar a:visited {
+    color: #ac1616;
+}
+
+/* filterbar untuk transaksi stok */
+.filter-bar {
+    margin-bottom: 20px; /* ini yang bikin ga nempel */
+}
+
+.filter-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #f5f7fa;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.filter-group label {
+    font-weight: 500;
+    color: #333;
+}
+
+.filter-group select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-group select:hover {
+    border-color: #007bff;
+}
+
+.filter-group select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 3px rgba(0,123,255,0.3);
+}
+
+.panel.form-panel {
+    max-width: auto;      /* batasi lebar */
+    margin: 20px auto;     /* biar ke tengah */
+    padding: 15px;         /* kecilin ruang dalam */
+    font-size: 12px;       /* kecilin teks */
+}
+
+.panel.form-panel input,
+.panel.form-panel select,
+.panel.form-panel textarea {
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.panel.form-panel label {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.panel.form-panel .form-group {
+    margin-bottom: 10px;
+}
+
+.panel.form-panel button {
+    padding: 6px 12px;
+    font-size: 13px;
+}
